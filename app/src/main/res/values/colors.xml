@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Sage Green & Dark Green Theme -->
+    <color name="sage_green">#8BA888</color>
+    <color name="dark_sage">#5F7161</color>
+    <color name="dark_green">#3E5041</color>
+    <color name="beige">#E8DCCF</color>
+    <color name="light_beige">#F5EFE7</color>
+    <color name="cream">#FAF3E0</color>
+    <color name="terracotta">#C97D60</color>
+    <color name="soft_white">#FEFEFE</color>
+    <color name="text_dark">#2D3319</color>
+    <color name="text_medium">#5F6F52</color>
+</resources>
